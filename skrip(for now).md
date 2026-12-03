@@ -70,7 +70,7 @@
 | Waktu & Aksi Klik | Ucapan Singkat (Lisan) |
 | :--- | :--- |
 | **`5:35`** `[KLIK]` **`Simulasi 8 mnt sebelum bus`** di Panel Demo kanan.<br>`[TUNJUK]` Banner oranye **`Cadangan waktu tinggal 8 menit`** & angka `1` di lonceng. | **`[P2]`** *"Menjelang jam berangkat, pengguna yang menyalakan pengingat menerima notifikasi tenang saat cadangan waktu tinggal 8 menit. Tidak ada hukuman jika ingin menggeser slot."* |
-| **`5:50`** `[KLIK]` **`Berangkat sekarang`** (atau buka tab **`Tiket`** → **`Simulasi scan dan catat tiba`**). | **`[P2]`** *"Setelah naik bus memakai tiket QRIS dan tiba di halte tujuan, pengguna menekan Catat tiba."* |
+| **`5:50`** `[KLIK]` **`Berangkat sekarang`** (atau buka tab **`Tiket`** → **`Pindai QR dan catat tiba`**). | **`[P2]`** *"Setelah naik bus memakai tiket QRIS dan tiba di halte tujuan, pengguna menekan Catat tiba."* |
 | **`6:00`** `[TUNJUK]` Modal: **`Rencana vs Aktual`**, **`Ringkasan Hemat`**, & **`Stempel Terbuka: Halte Veteran`**.<br>`[KLIK]` **`Simpan kalibrasi`**. | **`[P2]`** *"Sistem membandingkan waktu rencana dan aktual untuk mengkalibrasi rute—ini penerapan Alfred Effect. Sekaligus membuka Ringkasan Hemat dan satu Stempel Halte."* |
 | **`6:15`** `[KLIK]` Tab **`Rute Rutin`** → subtab **`Stempel Halte`**. | **`[P2]`** *"Di buku stempel, maksimal hanya 1 stempel baru yang bisa dibuka per hari agar pengguna terdorong kembali di hari berbeda."* |
 

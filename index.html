@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TRANSJATIM - AJAIB 2.0 | Rute Rutin</title>
-  <meta name="description" content="Prototipe pengembangan TRANSJATIM-AJAIB untuk membangun rutinitas harian pengguna">
+  <title>TRANSJATIM - AJAIB 2.0</title>
+  <meta name="description" content="Aplikasi TRANSJATIM-AJAIB dengan fitur Rute Rutin dan Stempel Halte">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -19,24 +19,21 @@
     <div class="phone-shell">
       <header class="ajaib-header">
         <div class="brand-lockup">
-          <svg class="brand-icon" viewBox="0 0 32 32" aria-hidden="true">
-            <rect x="3" y="4" width="20" height="24" rx="4" fill="none" stroke="var(--color-primary)" stroke-width="2.2"/>
-            <rect x="7" y="9" width="12" height="9" rx="2" fill="var(--color-primary-tint)"/>
-            <circle cx="24" cy="9" r="5" fill="var(--color-accent)"/>
-            <path d="M9 22h8" stroke="var(--color-primary)" stroke-width="2.2" stroke-linecap="round"/>
-          </svg>
+          <img class="brand-mark-img" src="assets/ajaib-mark.png" width="24" height="30" alt="">
           <span class="brand-wordmark">AJAIB</span>
         </div>
 
         <div class="header-actions">
-          <button type="button" class="icon-btn" id="headerShareBtn" aria-label="Ajak teman sejalur">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/>
+          <button type="button" class="header-icon-btn" id="headerShareBtn" aria-label="Ajak teman sejalur">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="3" fill="currentColor"/>
+              <path d="M5.5 7.5L12 12.5l6.5-5" fill="none" stroke="var(--color-surface)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
           </button>
-          <button type="button" class="icon-btn" id="headerBellBtn" aria-label="Pengingat keberangkatan">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M18 8a6 6 0 00-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10.5 21h3"/>
+          <button type="button" class="header-icon-btn" id="headerBellBtn" aria-label="Notifikasi keberangkatan">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 3a6 6 0 00-6 6c0 5.2-2.2 6.5-2.6 7.4A1 1 0 004.3 18h15.4a1 1 0 00.9-1.6C20.2 15.5 18 14.2 18 9a6 6 0 00-6-6z" fill="currentColor"/>
+              <path d="M9.8 19.5a2.4 2.4 0 004.4 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
             </svg>
             <span class="bell-count tabular" id="bellCount" hidden>1</span>
           </button>
@@ -47,30 +44,7 @@
         <!-- TAB 1: BERANDA -->
         <section class="tab-panel active" id="tab-beranda" aria-label="Beranda">
           <div class="home-hero">
-            <svg class="hero-art" viewBox="0 0 360 112" aria-hidden="true">
-              <rect x="18" y="34" width="38" height="74" rx="4" fill="var(--color-primary-tint)"/>
-              <rect x="64" y="20" width="44" height="88" rx="4" fill="var(--color-primary-tint)"/>
-              <rect x="260" y="28" width="42" height="80" rx="4" fill="var(--color-primary-tint)"/>
-              <rect x="310" y="42" width="34" height="66" rx="4" fill="var(--color-primary-tint)"/>
-              <rect x="0" y="96" width="360" height="16" fill="var(--color-primary-tint)"/>
-              <!-- Bus Trans Jatim -->
-              <rect x="12" y="42" width="144" height="54" rx="10" fill="var(--color-primary)"/>
-              <rect x="22" y="50" width="28" height="22" rx="4" fill="var(--color-surface)"/>
-              <rect x="56" y="50" width="32" height="22" rx="4" fill="var(--color-surface)"/>
-              <rect x="94" y="50" width="32" height="22" rx="4" fill="var(--color-surface)"/>
-              <rect x="132" y="50" width="16" height="30" rx="3" fill="var(--color-primary-tint)"/>
-              <circle cx="44" cy="96" r="10" fill="var(--color-ink)"/>
-              <circle cx="44" cy="96" r="4" fill="var(--color-surface)"/>
-              <circle cx="126" cy="96" r="10" fill="var(--color-ink)"/>
-              <circle cx="126" cy="96" r="4" fill="var(--color-surface)"/>
-              <!-- Halte -->
-              <rect x="206" y="36" width="96" height="6" rx="3" fill="var(--color-primary-dark)"/>
-              <rect x="216" y="42" width="6" height="54" fill="var(--color-primary-dark)"/>
-              <rect x="286" y="42" width="6" height="54" fill="var(--color-primary-dark)"/>
-              <rect x="228" y="68" width="52" height="6" rx="2" fill="var(--color-primary)"/>
-              <circle cx="246" cy="54" r="6" fill="var(--color-accent)"/>
-              <circle cx="268" cy="56" r="5" fill="var(--color-primary)"/>
-            </svg>
+            <img class="hero-banner-img" src="assets/ajaib-hero.png" width="738" height="194" alt="Ilustrasi bus Trans Jatim tiba di halte">
           </div>
 
           <button type="button" class="search-pill" id="homeSearchBtn">
@@ -79,7 +53,7 @@
               <circle cx="12" cy="12" r="6" fill="var(--color-accent)"/>
               <circle cx="12" cy="12" r="2.2" fill="var(--color-surface)"/>
             </svg>
-            <span class="search-pill-text">Cari tujuan dan atur jadwal tiba</span>
+            <span class="search-pill-text">Cari tujuan</span>
             <svg class="search-pill-glass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
               <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
             </svg>
@@ -89,78 +63,128 @@
             <!-- Dynamic Routine Card -->
             <div class="surface-card" id="homeRoutineCard"></div>
 
-            <!-- Authentic AJAIB 2.0 Quick Action Grid -->
-            <div class="ajaib-grid" aria-label="Menu layanan AJAIB">
+            <!-- Authentic AJAIB 2.0 Floating Medallion Grid -->
+            <div class="ajaib-grid" aria-label="Layanan utama AJAIB">
               <button type="button" class="ajaib-action" data-action="ticket">
                 <span class="ajaib-circle">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M9 6v12"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 7a2 2 0 012-2h12a2 2 0 012 2v2.5a2 2 0 000 5V17a2 2 0 01-2 2H6a2 2 0 01-2-2v-2.5a2 2 0 000-5V7z" fill="currentColor"/>
+                    <path d="M10 7.5v9" stroke="var(--color-surface)" stroke-width="1.8" stroke-dasharray="2.2 2.2" stroke-linecap="round"/>
+                  </svg>
                 </span>
                 <span class="ajaib-label">Tiket Bus</span>
               </button>
               <button type="button" class="ajaib-action" data-action="luxury">
                 <span class="ajaib-circle">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M14 10h4M14 14h4"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 7a2 2 0 012-2h12a2 2 0 012 2v2.5a2 2 0 000 5V17a2 2 0 01-2 2H6a2 2 0 01-2-2v-2.5a2 2 0 000-5V7z" fill="currentColor"/>
+                    <path d="M14.5 9.5l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z" fill="var(--color-surface)"/>
+                  </svg>
                 </span>
                 <span class="ajaib-label">Tiket Luxury</span>
               </button>
               <button type="button" class="ajaib-action" data-action="corridors">
                 <span class="ajaib-circle">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="7" cy="17" r="2.5"/><circle cx="17" cy="7" r="2.5"/><path d="M9.5 17H13a3 3 0 003-3v-4.5"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5" fill="currentColor"/>
+                    <circle cx="8.5" cy="15.5" r="2" fill="var(--color-surface)"/>
+                    <circle cx="15.5" cy="8.5" r="2" fill="var(--color-surface)"/>
+                    <path d="M10.5 15.5h2a2 2 0 002-2v-3" fill="none" stroke="var(--color-surface)" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
                 </span>
                 <span class="ajaib-label">Info Koridor</span>
               </button>
               <button type="button" class="ajaib-action" data-action="map">
                 <span class="ajaib-circle">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="12" r="8" fill="currentColor"/>
+                    <path d="M7 12h4l2-3 2 5" fill="none" stroke="var(--color-surface)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="14" y="4" width="7" height="6" rx="1.5" fill="var(--color-accent)"/>
+                  </svg>
                 </span>
                 <span class="ajaib-label">Peta Koridor</span>
               </button>
               <button type="button" class="ajaib-action" data-action="guide">
                 <span class="ajaib-circle">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="5" y="3" width="14" height="18" rx="3.5" fill="currentColor"/>
+                    <path d="M10.2 9.2l4.8 2.8-4.8 2.8z" fill="var(--color-surface)"/>
+                  </svg>
                 </span>
                 <span class="ajaib-label">Panduan Pemula</span>
               </button>
               <button type="button" class="ajaib-action" data-action="stamps">
                 <span class="ajaib-circle">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M9 12l2 2 4-4"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" fill="currentColor"/>
+                    <circle cx="12" cy="12" r="6.2" fill="none" stroke="var(--color-surface)" stroke-width="1.5" stroke-dasharray="2 2"/>
+                    <path d="M9.5 12.2l1.8 1.8 3.5-3.6" fill="none" stroke="var(--color-surface)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
                 </span>
                 <span class="ajaib-label">Stempel Halte</span>
               </button>
               <button type="button" class="ajaib-action" data-action="ar">
                 <span class="ajaib-circle">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s6-5.5 6-11a6 6 0 10-12 0c0 5.5 6 11 6 11z"/><circle cx="12" cy="10" r="2"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 21s7-5.8 7-11.2a7 7 0 10-14 0C5 15.2 12 21 12 21z" fill="currentColor"/>
+                    <rect x="9" y="7.5" width="6" height="5" rx="1.2" fill="var(--color-surface)"/>
+                  </svg>
                 </span>
                 <span class="ajaib-label">Halte AR</span>
               </button>
               <button type="button" class="ajaib-action" data-action="urc">
                 <span class="ajaib-circle">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V7z"/><path d="M9.5 12l2 2 3.5-4"/></svg>
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3l8 3.6v5.4c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6.6z" fill="currentColor"/>
+                    <path d="M9.2 12.2l2 2 3.8-4" fill="none" stroke="var(--color-surface)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
                 </span>
                 <span class="ajaib-label">Layanan URC</span>
               </button>
             </div>
 
-            <h2 class="section-title">Penawaran dan Info</h2>
-            <div class="surface-card">
-              <div class="promo-row">
-                <div class="promo-badge tabular">2,5rb</div>
-                <div class="promo-copy">
-                  <h3 class="card-title">Tarif Pelajar dan Mahasiswa</h3>
-                  <p class="card-sub">Berlaku di semua koridor Trans Jatim dengan transit gratis di bawah 2 jam.</p>
-                </div>
+            <h2 class="section-title">Promo dan Penawaran Eksklusif</h2>
+            <div class="promo-banner">
+              <div>
+                <h3 class="promo-banner-title">Tarif Pelajar dan Mahasiswa</h3>
+                <p class="promo-banner-sub">Berlaku di seluruh koridor Trans Jatim, gratis pindah koridor di bawah 2 jam.</p>
               </div>
+              <span class="promo-price-pill tabular">Rp2.500</span>
             </div>
-            <div class="surface-card">
-              <div class="promo-row">
-                <div class="promo-badge accent" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12v7a2 2 0 01-2 2H6a2 2 0 01-2-2v-7"/><path d="M12 3v18M3 7h18v5H3z"/></svg>
+
+            <div class="promo-banner warm">
+              <div>
+                <h3 class="promo-banner-title">Kupon Loyalitas Mitra Halte</h3>
+                <p class="promo-banner-sub">Penawaran mingguan mitra sekitar halte bagi penumpang rutin.</p>
+              </div>
+              <button type="button" class="btn-secondary" id="homePromoBtn">Buka</button>
+            </div>
+
+            <h2 class="section-title">Info dan Layanan</h2>
+            <div class="menu-list" aria-label="Informasi tambahan AJAIB">
+              <div class="menu-item">
+                <div class="menu-item-left">
+                  <span class="menu-icon-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a9 9 0 00-9 9c0 1.8.5 3.5 1.5 4.9L3 21l4.3-1.4A9 9 0 1012 3zm1 13h-2v-2h2v2zm0-4h-2V7h2v5z"/></svg>
+                  </span>
+                  <div>
+                    <h3 class="card-title">Butuh bantuan? Cek FAQ</h3>
+                    <p class="card-sub">Panduan pembayaran, transit, dan ketentuan tarif pelajar.</p>
+                  </div>
                 </div>
-                <div class="promo-copy">
-                  <h3 class="card-title">Penawaran Loyalitas Halte</h3>
-                  <p class="card-sub">Kupon mingguan mitra pemerintah untuk penumpang rutin yang membuka rute.</p>
+                <svg class="menu-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-left">
+                  <span class="menu-icon-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15 4l-6 2-6-2v14l6 2 6-2 6 2V6l-6-2zm-5 3.4l4-1.3v10.5l-4 1.3V7.4z"/></svg>
+                  </span>
+                  <div>
+                    <h3 class="card-title">Peta Rute Offline</h3>
+                    <p class="card-sub">Simpan bagan rute koridor tanpa koneksi internet.</p>
+                  </div>
                 </div>
-                <button type="button" class="btn-secondary" id="homePromoBtn">Lihat</button>
+                <svg class="menu-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
               </div>
             </div>
           </div>
@@ -180,7 +204,7 @@
               <div class="card-head">
                 <div>
                   <h1 class="card-title">Atur Jadwal Tiba</h1>
-                  <p class="card-sub">Pilih koridor dan cadangan waktu aman sebelum berangkat.</p>
+                  <p class="card-sub">Bandingkan jam berangkat dan kondisi kepadatan armada.</p>
                 </div>
                 <button type="button" class="text-link" id="openGuideInline">Panduan 30 dtk</button>
               </div>
@@ -196,7 +220,7 @@
 
               <div class="field-row">
                 <div class="field-group">
-                  <label class="field-label" for="routineLabel">Label jadwal</label>
+                  <label class="field-label" for="routineLabel">Nama jadwal</label>
                   <input class="control-input" id="routineLabel" value="Jadwal pagi">
                 </div>
                 <div class="field-group">
@@ -214,17 +238,17 @@
               </div>
 
               <div class="field-group">
-                <span class="field-label">Bandingkan opsi keberangkatan</span>
+                <span class="field-label">Rekomendasi keberangkatan</span>
                 <div class="slot-list" id="slotList"></div>
               </div>
 
               <div class="field-group">
-                <label class="field-label" for="routeNote">Catatan pribadi halte</label>
+                <label class="field-label" for="routeNote">Catatan halte pribadi</label>
                 <input class="control-input" id="routeNote" value="Tunggu di sisi teduh dekat pintu depan">
               </div>
 
               <label class="switch-row" for="optInReminder">
-                <span>Ingatkan saat cadangan waktu menipis</span>
+                <span>Pengingat saat cadangan waktu menipis</span>
                 <input type="checkbox" switch id="optInReminder" checked>
               </label>
 
@@ -240,12 +264,12 @@
             <div class="surface-card">
               <div class="card-head">
                 <div>
-                  <h2 class="card-title">Buku Stempel Halte</h2>
-                  <p class="card-sub">Buka maksimal 1 stempel baru setiap hari perjalanan.</p>
+                  <h2 class="card-title">Koleksi Stempel Halte</h2>
+                  <p class="card-sub">Ketuk kartu stempel untuk melihat info kuliner dan akses halte.</p>
                 </div>
                 <span class="pill-tag tabular" id="stampCounterPill">0/4 terbuka</span>
               </div>
-              <p class="card-sub" id="stampCapBanner" hidden></p>
+              <p class="card-sub divider-row" id="stampCapBanner" hidden></p>
             </div>
             <div class="stamp-grid" id="stampGrid"></div>
           </div>
@@ -255,60 +279,72 @@
             <div class="surface-card">
               <div class="card-head">
                 <div>
-                  <h2 class="card-title">Peta Eksplorasi Koridor</h2>
-                  <p class="card-sub">Ketuk koridor pada peta untuk melihat progres atau pratinjau wilayah baru.</p>
+                  <h2 class="card-title">Peta Jaringan Koridor</h2>
+                  <p class="card-sub">Ketuk jalur koridor untuk melihat halte terbuka atau pratinjau wilayah.</p>
                 </div>
                 <span class="pill-tag tabular" id="mapUnlockedPill">1/5 koridor</span>
               </div>
-              <div style="margin-top: 10px;">
-                <svg class="map-canvas" viewBox="0 0 340 230" aria-label="Peta skematik koridor Trans Jatim Jawa Timur">
-                  <!-- Pulau Jawa Timur & Madura skematik -->
-                  <path d="M18 68 L145 52 L195 62 L245 78 L280 120 L310 198 L24 210 Z" fill="var(--color-surface)" stroke="var(--color-border)" stroke-width="1.5"/>
-                  <path d="M198 32 L320 30 L328 58 L206 60 Z" fill="var(--color-surface)" stroke="var(--color-border)" stroke-width="1.5"/>
 
-                  <!-- Koridor K1 Sda-Sby-Gresik -->
-                  <g class="map-node" data-corridor="k1" tabindex="0" role="button" aria-label="Koridor 1 Sidoarjo Surabaya Gresik">
-                    <path d="M150 74 L176 92 L174 124" fill="none" stroke="var(--corridor-fog)" stroke-width="6" stroke-linecap="round" id="path-k1"/>
-                    <circle cx="150" cy="74" r="7" fill="var(--corridor-k1)"/>
-                    <circle cx="176" cy="92" r="8" fill="var(--corridor-k1)"/>
-                    <circle cx="174" cy="124" r="7" fill="var(--corridor-k1)"/>
-                    <text x="114" y="70" font-size="10" font-weight="700" fill="var(--color-ink)">Gresik</text>
-                    <text x="186" y="95" font-size="10" font-weight="700" fill="var(--color-ink)">Surabaya</text>
-                    <text x="184" y="128" font-size="10" font-weight="700" fill="var(--color-ink)">Sidoarjo</text>
-                  </g>
+              <svg class="map-canvas" viewBox="0 0 340 236" aria-label="Peta jaringan koridor Trans Jatim Jawa Timur">
+                <!-- Garis lintang-bujur tipis laut -->
+                <path d="M0 60h340M0 120h340M0 180h340M85 0v236M170 0v236M255 0v236" stroke="var(--color-border)" stroke-width="0.6" opacity="0.5"/>
 
-                  <!-- Koridor K2 Mojokerto-Sby -->
-                  <g class="map-node" data-corridor="k2" tabindex="0" role="button" aria-label="Koridor 2 Surabaya Mojokerto">
-                    <path d="M104 114 L176 92" fill="none" stroke="var(--corridor-fog)" stroke-width="5" stroke-linecap="round" id="path-k2"/>
-                    <circle cx="104" cy="114" r="7" fill="var(--corridor-k2)"/>
-                    <text x="54" y="110" font-size="10" font-weight="700" fill="var(--color-ink)">Mojokerto</text>
-                  </g>
+                <!-- Daratan Jawa Timur (Siluet geografis realistis) -->
+                <path d="M10 88 C38 74, 72 62, 112 60 C138 59, 152 68, 166 78 C176 85, 178 96, 174 108 C182 118, 202 126, 238 128 C268 130, 294 134, 316 148 C326 164, 322 194, 304 214 L24 218 C14 196, 8 140, 10 88 Z" fill="var(--color-land)" stroke="var(--color-primary-tint)" stroke-width="1.5"/>
 
-                  <!-- Koridor K5 Surabaya-Bangkalan -->
-                  <g class="map-node" data-corridor="k5" tabindex="0" role="button" aria-label="Koridor 5 Surabaya Bangkalan">
-                    <path d="M176 92 L222 46" fill="none" stroke="var(--corridor-fog)" stroke-width="5" stroke-linecap="round" id="path-k5"/>
-                    <circle cx="222" cy="46" r="7" fill="var(--corridor-k5)"/>
-                    <text x="234" y="49" font-size="10" font-weight="700" fill="var(--color-ink)">Bangkalan</text>
-                  </g>
+                <!-- Pulau Madura -->
+                <path d="M180 42 C204 34, 258 32, 308 38 C318 42, 320 54, 304 60 C268 64, 214 66, 184 62 C174 58, 173 47, 180 42 Z" fill="var(--color-land)" stroke="var(--color-primary-tint)" stroke-width="1.5"/>
 
-                  <!-- Koridor M1 Malang Raya (Default Active) -->
-                  <g class="map-node" data-corridor="m1" tabindex="0" role="button" aria-label="Koridor I Malang Raya Gajayana">
-                    <path d="M144 162 L176 170 L204 182" fill="none" stroke="var(--corridor-m1)" stroke-width="7" stroke-linecap="round" id="path-m1"/>
-                    <circle cx="144" cy="162" r="7" fill="var(--color-accent)"/>
-                    <circle cx="176" cy="170" r="8" fill="var(--corridor-m1)"/>
-                    <circle cx="204" cy="182" r="7" fill="var(--corridor-m1)"/>
-                    <text x="108" y="158" font-size="10" font-weight="700" fill="var(--color-ink)">Batu</text>
-                    <text x="128" y="186" font-size="10" font-weight="800" fill="var(--color-primary-dark)">Malang (M1)</text>
-                  </g>
+                <!-- Kabut halus wilayah utara belum dijelajahi -->
+                <ellipse cx="164" cy="92" rx="84" ry="44" fill="var(--color-fog-veil)" id="fogNorth"/>
 
-                  <!-- Koridor M2 Kanjuruhan -->
-                  <g class="map-node" data-corridor="m2" tabindex="0" role="button" aria-label="Koridor II Malang Raya Kanjuruhan">
-                    <path d="M176 170 L174 202" fill="none" stroke="var(--corridor-fog)" stroke-width="5" stroke-linecap="round" id="path-m2"/>
-                    <circle cx="174" cy="202" r="7" fill="var(--corridor-m2)"/>
-                    <text x="186" y="205" font-size="10" font-weight="700" fill="var(--color-ink)">Kepanjen</text>
-                  </g>
-                </svg>
-              </div>
+                <!-- Koridor K2 Surabaya - Mojokerto -->
+                <g class="map-node" data-corridor="k2" tabindex="0" role="button" aria-label="Koridor 2 Surabaya Mojokerto">
+                  <path d="M114 118 Q144 108 170 94" fill="none" stroke="var(--color-surface)" stroke-width="8" stroke-linecap="round"/>
+                  <path d="M114 118 Q144 108 170 94" fill="none" stroke="var(--corridor-fog)" stroke-width="4.5" stroke-linecap="round" id="path-k2"/>
+                  <circle cx="114" cy="118" r="6" fill="var(--color-surface)" stroke="var(--corridor-k2)" stroke-width="3"/>
+                  <text x="58" y="122" font-size="9.5" font-weight="700" fill="var(--color-ink)">Mojokerto</text>
+                </g>
+
+                <!-- Koridor K1 Sidoarjo - Surabaya - Gresik -->
+                <g class="map-node" data-corridor="k1" tabindex="0" role="button" aria-label="Koridor 1 Sidoarjo Surabaya Gresik">
+                  <path d="M148 74 L170 94 L172 124" fill="none" stroke="var(--color-surface)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M148 74 L170 94 L172 124" fill="none" stroke="var(--corridor-fog)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" id="path-k1"/>
+                  <circle cx="148" cy="74" r="6" fill="var(--color-surface)" stroke="var(--corridor-k1)" stroke-width="3"/>
+                  <circle cx="170" cy="94" r="6.5" fill="var(--color-surface)" stroke="var(--corridor-k1)" stroke-width="3"/>
+                  <circle cx="172" cy="124" r="6" fill="var(--color-surface)" stroke="var(--corridor-k1)" stroke-width="3"/>
+                  <text x="110" y="72" font-size="9.5" font-weight="700" fill="var(--color-ink)">Gresik</text>
+                  <text x="181" y="98" font-size="9.5" font-weight="700" fill="var(--color-ink)">Surabaya</text>
+                  <text x="182" y="127" font-size="9.5" font-weight="700" fill="var(--color-ink)">Sidoarjo</text>
+                </g>
+
+                <!-- Koridor K5 Surabaya - Bangkalan (Suramadu) -->
+                <g class="map-node" data-corridor="k5" tabindex="0" role="button" aria-label="Koridor 5 Surabaya Bangkalan">
+                  <path d="M170 94 L194 56" fill="none" stroke="var(--color-surface)" stroke-width="8" stroke-linecap="round"/>
+                  <path d="M170 94 L194 56" fill="none" stroke="var(--corridor-fog)" stroke-width="4.5" stroke-linecap="round" id="path-k5"/>
+                  <circle cx="194" cy="56" r="6" fill="var(--color-surface)" stroke="var(--corridor-k5)" stroke-width="3"/>
+                  <text x="204" y="54" font-size="9.5" font-weight="700" fill="var(--color-ink)">Bangkalan</text>
+                </g>
+
+                <!-- Koridor M2 Malang - Kepanjen -->
+                <g class="map-node" data-corridor="m2" tabindex="0" role="button" aria-label="Koridor II Malang Raya Kanjuruhan">
+                  <path d="M170 172 L168 204" fill="none" stroke="var(--color-surface)" stroke-width="8" stroke-linecap="round"/>
+                  <path d="M170 172 L168 204" fill="none" stroke="var(--corridor-fog)" stroke-width="4.5" stroke-linecap="round" id="path-m2"/>
+                  <circle cx="168" cy="204" r="6" fill="var(--color-surface)" stroke="var(--corridor-m2)" stroke-width="3"/>
+                  <text x="179" y="207" font-size="9.5" font-weight="700" fill="var(--color-ink)">Kepanjen</text>
+                </g>
+
+                <!-- Koridor M1 Malang Raya (Aktif & Terbuka) -->
+                <g class="map-node" data-corridor="m1" tabindex="0" role="button" aria-label="Koridor I Malang Raya Gajayana">
+                  <path d="M140 160 L170 172 L196 180" fill="none" stroke="var(--color-surface)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M140 160 L170 172 L196 180" fill="none" stroke="var(--corridor-m1)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" id="path-m1"/>
+                  <circle cx="140" cy="160" r="6" fill="var(--color-accent)" stroke="var(--color-surface)" stroke-width="2"/>
+                  <circle cx="170" cy="172" r="7.5" fill="var(--corridor-m1)" stroke="var(--color-surface)" stroke-width="2.5"/>
+                  <circle cx="196" cy="180" r="6" fill="var(--corridor-m1)" stroke="var(--color-surface)" stroke-width="2"/>
+                  <text x="108" y="157" font-size="9.5" font-weight="700" fill="var(--color-ink)">Batu</text>
+                  <text x="106" y="187" font-size="10" font-weight="800" fill="var(--color-primary-dark)">Malang (M1)</text>
+                </g>
+              </svg>
             </div>
             <div class="surface-card" id="mapDetailCard"></div>
           </div>
@@ -332,7 +368,7 @@
 
       <nav class="bottom-nav" aria-label="Navigasi utama AJAIB">
         <button type="button" class="nav-tab active" data-tab="beranda">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1H4a1 1 0 01-1-1z"/><circle cx="12" cy="14" r="2.2"/></svg>
           <span>Beranda</span>
         </button>
         <button type="button" class="nav-tab" data-tab="rutin">
@@ -340,24 +376,29 @@
           <span>Rute Rutin</span>
         </button>
         <button type="button" class="nav-tab" data-tab="tiket">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 10h8M8 14h5"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a1 1 0 011 1v15l-3-2-3 2-2-2-2 2-3-2-3 2V5a1 1 0 011-1z"/><path d="M9 9h6M9 13h4"/></svg>
           <span>Tiket</span>
         </button>
         <button type="button" class="nav-tab" data-tab="profil">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="9.5" r="3"/><path d="M6.8 18.2c1.2-2.2 3-3.2 5.2-3.2s4 1 5.2 3.2"/></svg>
           <span>Profil</span>
         </button>
       </nav>
+
+      <div class="toast" id="toast" role="status" aria-live="polite">
+        <div class="toast-title" id="toastTitle">Tersimpan</div>
+        <div class="toast-msg" id="toastMsg">Perubahan diterapkan.</div>
+      </div>
     </div>
 
-    <!-- Toggleable 16:9 Demo Companion Panel -->
+    <!-- Dark Studio Presenter Dock (16:9 Companion) -->
     <aside class="demo-panel" aria-label="Panel kontrol demo video">
       <div class="demo-panel-head">
         <div>
           <h2 class="card-title">Kontrol Demo</h2>
-          <p class="card-sub">Simulasi fase perjalanan dan Octalysis</p>
+          <p class="card-sub">Remote presentasi luar aplikasi</p>
         </div>
-        <button type="button" class="btn-ghost" id="demoResetBtn">Reset</button>
+        <button type="button" class="dock-reset-btn" id="demoResetBtn">Reset</button>
       </div>
 
       <div class="phase-grid">
@@ -376,52 +417,56 @@
       </div>
 
       <div>
-        <p class="card-sub" style="margin-bottom: 6px; font-weight: 700;">Cakupan 8 Core Drives saat demo</p>
+        <p class="card-sub" style="margin-bottom: 8px; font-weight: 700;">Cakupan 8 Core Drives saat demo</p>
         <div class="cd-coverage" id="cdCoverage"></div>
       </div>
     </aside>
   </div>
 
-  <!-- Native <dialog> Modals -->
-  <dialog id="guideDialog" closedby="any" aria-labelledby="guideTitle">
+  <!-- Native <dialog> Sheets -->
+  <dialog class="story-dialog" id="guideDialog" closedby="any" aria-labelledby="guideTitle">
     <form method="dialog">
+      <div class="story-bars" aria-hidden="true">
+        <div class="story-bar is-done" id="storyBar0"><div class="story-bar-fill"></div></div>
+        <div class="story-bar" id="storyBar1"><div class="story-bar-fill"></div></div>
+        <div class="story-bar" id="storyBar2"><div class="story-bar-fill"></div></div>
+      </div>
       <div class="dialog-head">
-        <h1 class="dialog-title" id="guideTitle">Video Panduan Pemula</h1>
+        <div>
+          <h1 class="dialog-title" id="guideTitle">Panduan Penumpang Baru</h1>
+          <p class="card-sub" style="color: var(--color-dock-muted);">Dari komunitas Trans Jatim (30 detik)</p>
+        </div>
         <button type="submit" class="dialog-close" aria-label="Tutup">×</button>
       </div>
-      <p class="card-sub">Panduan 30 detik dari sesama penumpang agar perjalanan pertama terasa ringan.</p>
-      <div class="guide-step">
-        <strong>1. Siapkan tiket QRIS di AJAIB</strong>
-        <p class="card-sub">Pilih tarif Pelajar Rp2.500 atau Umum Rp5.000, lalu pindai di mesin pintu masuk bus.</p>
-      </div>
-      <div class="guide-step">
-        <strong>2. Cek kode koridor dan arah halte</strong>
-        <p class="card-sub">Cocokkan kode koridor di kaca depan bus dan posisi halte tujuan di peta AJAIB.</p>
-      </div>
-      <div class="guide-step">
-        <strong>3. Hindari jam paling padat bila memungkinkan</strong>
-        <p class="card-sub">Pilih slot keberangkatan 10 hingga 15 menit lebih awal agar masih dapat tempat duduk.</p>
-      </div>
+      <div class="story-stage" id="storyStage"></div>
       <div class="btn-row">
-        <button type="submit" class="btn-primary" autofocus>Saya paham</button>
+        <button type="button" class="dock-reset-btn" id="storyNextBtn">Slide berikutnya</button>
+        <button type="submit" class="btn-glow" autofocus>Saya paham</button>
       </div>
     </form>
   </dialog>
 
   <dialog id="arrivalDialog" closedby="any" aria-labelledby="arrivalTitle">
+    <div class="sheet-handle" aria-hidden="true"></div>
     <div id="arrivalDialogBody"></div>
+  </dialog>
+
+  <dialog id="stampDetailDialog" closedby="any" aria-labelledby="stampDetailTitle">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div id="stampDetailBody"></div>
   </dialog>
 
   <dialog id="shareDialog" closedby="any" aria-labelledby="shareTitle">
     <form method="dialog">
+      <div class="sheet-handle" aria-hidden="true"></div>
       <div class="dialog-head">
         <h1 class="dialog-title" id="shareTitle">Ajak Teman Sejalur</h1>
         <button type="submit" class="dialog-close" aria-label="Tutup">×</button>
       </div>
-      <div class="guide-step">
-        <strong id="shareRoutePreview">Koridor I Malang Raya (Landungsari - Veteran)</strong>
+      <div class="surface-card tinted">
+        <strong class="card-title" id="shareRoutePreview">Koridor I Malang Raya (Landungsari - Veteran)</strong>
         <p class="card-sub" id="shareTimePreview">Berangkat 06.42 WIB, estimasi tiba 07.14 WIB.</p>
-        <p class="card-sub">Ongkos Rp2.500 dengan estimasi hemat 0,40 kg CO2 dibanding motor.</p>
+        <p class="card-sub">Tarif pelajar Rp2.500, estimasi hemat 0,40 kg CO2 dibanding motor.</p>
       </div>
       <div class="btn-row">
         <button type="button" class="btn-primary" id="copyInviteBtn" autofocus>Salin tautan ajakan</button>
@@ -432,36 +477,32 @@
 
   <dialog id="corridorInfoDialog" closedby="any" aria-labelledby="corridorInfoTitle">
     <form method="dialog">
+      <div class="sheet-handle" aria-hidden="true"></div>
       <div class="dialog-head">
-        <h1 class="dialog-title" id="corridorInfoTitle">Info Koridor Trans Jatim</h1>
+        <h1 class="dialog-title" id="corridorInfoTitle">Daftar Koridor Trans Jatim</h1>
         <button type="submit" class="dialog-close" aria-label="Tutup">×</button>
       </div>
-      <div class="guide-step" style="display: flex; align-items: center; gap: 10px;">
+      <div style="display: flex; align-items: center; gap: 12px; padding: 8px 0;">
         <span class="corridor-badge corridor-m1">M1</span>
-        <div><strong>Koridor I Malang Raya</strong><p class="card-sub">Hamid Rusdi - Landungsari - Batu (05.00 - 21.00)</p></div>
+        <div><strong class="card-title">Koridor I Malang Raya</strong><p class="card-sub">Hamid Rusdi - Landungsari - Batu (05.00 - 21.00 WIB)</p></div>
       </div>
-      <div class="guide-step" style="display: flex; align-items: center; gap: 10px;">
+      <div class="divider-row" style="display: flex; align-items: center; gap: 12px;">
         <span class="corridor-badge corridor-m2">M2</span>
-        <div><strong>Koridor II Malang Raya</strong><p class="card-sub">Arjosari - Madyopuro - Kepanjen (05.00 - 21.00)</p></div>
+        <div><strong class="card-title">Koridor II Malang Raya</strong><p class="card-sub">Arjosari - Madyopuro - Kepanjen (05.00 - 21.00 WIB)</p></div>
       </div>
-      <div class="guide-step" style="display: flex; align-items: center; gap: 10px;">
+      <div class="divider-row" style="display: flex; align-items: center; gap: 12px;">
         <span class="corridor-badge corridor-k1">1</span>
-        <div><strong>Koridor 1 Gerbangkertosusila</strong><p class="card-sub">Sidoarjo via Surabaya - Gresik (05.00 - 21.00)</p></div>
+        <div><strong class="card-title">Koridor 1 Gerbangkertosusila</strong><p class="card-sub">Sidoarjo via Surabaya - Gresik (05.00 - 21.00 WIB)</p></div>
       </div>
-      <div class="guide-step" style="display: flex; align-items: center; gap: 10px;">
+      <div class="divider-row" style="display: flex; align-items: center; gap: 12px;">
         <span class="corridor-badge corridor-k5">5</span>
-        <div><strong>Koridor 5 Suramadu</strong><p class="card-sub">Surabaya - Bangkalan (05.00 - 21.00)</p></div>
+        <div><strong class="card-title">Koridor 5 Suramadu</strong><p class="card-sub">Surabaya - Bangkalan (05.00 - 21.00 WIB)</p></div>
       </div>
       <div class="btn-row">
         <button type="submit" class="btn-primary" autofocus>Tutup</button>
       </div>
     </form>
   </dialog>
-
-  <div class="toast" id="toast" role="status" aria-live="polite">
-    <div class="toast-title" id="toastTitle">Tersimpan</div>
-    <div class="toast-msg" id="toastMsg">Perubahan diterapkan.</div>
-  </div>
 
   <script src="app.js"></script>
 </body>

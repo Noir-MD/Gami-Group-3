@@ -37,7 +37,7 @@ Navigasi utama berada di 4 tab bawah:
    - **Stempel Halte:** lihat koleksi kartu stempel halte. Setiap hari perjalanan membuka maksimal 1 stempel baru berisi info praktis di sekitar halte.
    - **Peta Koridor:** ketuk wilayah koridor di peta Jawa Timur untuk melihat halte yang sudah terbuka maupun pratinjau stempel pada koridor yang masih terkunci.
 3. **Tiket**
-   - Menampilkan simulasi tiket pelajar QRIS (`Rp2.500`, transit gratis di bawah 2 jam) beserta tombol **Simulasi scan dan catat tiba** untuk memicu evaluasi waktu rencana vs aktual dan membuka stempel.
+   - Menampilkan tiket pelajar QRIS (`Rp2.500`, transit gratis di bawah 2 jam) beserta tombol **Pindai QR dan catat tiba** untuk memicu evaluasi waktu rencana vs aktual dan membuka stempel.
 4. **Profil**
    - Menampilkan **Ringkasan Hemat** (estimasi penghematan biaya, waktu bebas menyetir, dan pengurangan emisi $\text{CO}_2$ dibanding motor pribadi berdasarkan faktor IPCC/KLHK/ITDP), lencana pencapaian, serta **Promo Loyalitas Mitra Halte**.
 
